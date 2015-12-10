@@ -1,6 +1,9 @@
  * Controller
-  - Finds boards
-  - Sends Controller IP for both boards, through a GET request
+  * Init processes:
+   - Finds boards
+   - Sends Controller IP for both boards, through a GET request
+  * Post-init commands:
+   - erase old images
  * Board-rgb
   - starts read init-conf process
  * Board-nir
@@ -10,6 +13,7 @@
 
  * init-conf process:
   - starts a background thread that runs in a infinity loop each 3 seconds and collects data (imagery-plan) for the next flight
+  - waits for a imagery-plan.launch data 
 
 ***
 

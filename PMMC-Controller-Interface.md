@@ -5,7 +5,9 @@
   - starts read init-conf process
  * Board-nir
   - starts read init-conf process
+
 ***
+
  * init-conf process:
   - starts a background thread that runs in a infinity loop each 3 seconds
 

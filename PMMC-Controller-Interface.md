@@ -5,9 +5,9 @@
   2. Post-init commands:
     - erase old images
     - list images
- * Board-rgb
+ * Board-rgb (master)
   - starts read init-conf process
- * Board-nir
+ * Board-nir (slave)
   - starts read init-conf process
 
 ***
@@ -25,3 +25,4 @@
 
  * Notes:
    1. Both boards just send responses to Controller, through a basic http server implementation using Python SimpleHTTPServer module;
+   2. Board-rgb (master): The board that has the barometer and the one that sends data to slave board take pictures and turn on/off the wifi interface;

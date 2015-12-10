@@ -9,5 +9,10 @@
 ***
 
  * init-conf process:
-  - starts a background thread that runs in a infinity loop each 3 seconds
+  - starts a background thread that runs in a infinity loop each 3 seconds and collects data (imagery-plan) for the next flight
+
+***
+
+ * imagery-plan:
+  - launch (true|false)
 

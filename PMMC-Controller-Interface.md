@@ -4,6 +4,7 @@
     - Sends Controller IP for both boards, through a GET request
   2. Post-init commands:
     - erase old images
+    - list images
  * Board-rgb
   - starts read init-conf process
  * Board-nir

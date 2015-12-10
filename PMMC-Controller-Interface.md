@@ -21,3 +21,7 @@
  * imagery-plan:
   - launch (true|false)
 
+***
+
+ * Notes:
+   1. Both boards just send responses to Controller, through a basic http server implementation using Python SimpleHTTPServer module;

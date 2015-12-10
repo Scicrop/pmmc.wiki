@@ -1,8 +1,8 @@
  * Controller
   1. Init processes:
     - Finds boards
-    - Sends Controller IP for both boards, through a GET request
-  2. Post-init commands:
+    - Sends Controller IP for master board, through a GET request
+  2. Post-init GET commands:
     - erase old images
     - list images
  * Board-rgb (master)
@@ -19,7 +19,7 @@
 ***
 
  * imagery-plan:
-  - launch (true|false)
+  - launch (true|false): If launch is true, it disables wifi interface
 
 ***
 

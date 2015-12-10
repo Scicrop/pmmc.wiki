@@ -1,8 +1,8 @@
  * Controller
-  - Init processes:
+  1. Init processes:
    - Finds boards
    - Sends Controller IP for both boards, through a GET request
-  - Post-init commands:
+  2. Post-init commands:
    - erase old images
  * Board-rgb
   - starts read init-conf process
